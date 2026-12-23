@@ -4,7 +4,7 @@ This repository contains my daily programming assignments and practice exercises
 
 ---
 
-## Day 1 | 18 Dec 2026
+## Day 1 : 18 Dec 2026
 
 - Annual Personal Income Tax Progressive Slab Calculator
 - Freight Cargo Multi-Zone Distance and Hazard Tariff
@@ -13,7 +13,7 @@ This repository contains my daily programming assignments and practice exercises
 
 ---
 
-## Day 2 | 19 Dec 2026
+## Day 2 : 19 Dec 2026
 
 - Three-Factor Loan Approval Risk Tier Screener
 - Quadratic Equation Roots Nature and Value Finder
@@ -21,7 +21,7 @@ This repository contains my daily programming assignments and practice exercises
 - Warehouse Four-Corner Overlap Rectangle Checker
 
 ---
-## Day 3 | 21 Dec 2026
+## Day 3 : 21 Dec 2026
 - Smart Thermostat Seasonal Energy Mode Selector
 - Combined Access Rights Checker (View, Edit, Delete)
 - University Ending Score & Honors Standing Converter
