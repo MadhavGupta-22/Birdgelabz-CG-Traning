@@ -21,9 +21,32 @@ This repository contains my daily programming assignments and practice exercises
 - Warehouse Four-Corner Overlap Rectangle Checker
 
 ---
+
 ## Day 3 : 21 Dec 2026
+
 - Smart Thermostat Seasonal Energy Mode Selector
 - Combined Access Rights Checker (View, Edit, Delete)
 - University Ending Score & Honors Standing Converter
 - Water Supply Meter Tiered Commercial Bill
 - Exact Change Coin & Note Minimum Breakdown
+
+---
+
+## Day 4 : 26 Dec 2026
+
+- Train Arrival 24-Hour Time Addition With Day Wrap
+- Parcel Delivery Priority Lane Score Assigner
+
+---
+
+## Day 5 : 26 Dec 2026
+
+- Spiral Clockwise Matrix Traversal
+- 90-Degree Clockwise Matrix Rotation
+- Terrain Map Saddle-Point Lookout Spotter
+- Pascal's Triangle Rows Builder
+- Daily Profit Best Unbroken Streak Total
+- Grid Row-Zero Cleaner (Without Chain Reaction)
+- Stock Price Single Buy-Then-Sell Best Profit
+- Longest Consecutive Sequence Spotter
+- Hollow Diamond Star Pattern Generator
