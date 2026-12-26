@@ -1,52 +1,31 @@
-# BridgeLabz – Capgemini Training
+# Day 4 - Java Programming Practice (Capgemini Training) [26-12-26]
 
-This repository contains my daily programming assignments and practice exercises completed during the BridgeLabz training program for Capgemini.
-
----
-
-## Day 1 : 18 Dec 2026
-
-- Annual Personal Income Tax Progressive Slab Calculator
-- Freight Cargo Multi-Zone Distance and Hazard Tariff
-- Calendar Next-Day Date Rollover Calculator
-- Clock Angle Between Hour and Minute Hands
+This folder contains my Day 4 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on time arithmetic with day rollover, conditional scoring, and priority-based classification using Java.
 
 ---
 
-## Day 2 : 19 Dec 2026
+## Problems Covered
 
-- Three-Factor Loan Approval Risk Tier Screener
-- Quadratic Equation Roots Nature and Value Finder
-- Hotel Room Tariff With Season, Weekend & Breakfast Rules
-- Warehouse Four-Corner Overlap Rectangle Checker
+### 1. Train Arrival 24-Hour Time Addition With Day Wrap
+**File:** `Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java`
 
----
+Implemented a 24-hour arrival time calculator that converts departure time and travel duration into total minutes, computes elapsed days, and wraps the resulting arrival time cleanly into 24-hour `HH MM` format.
 
-## Day 3 : 21 Dec 2026
-
-- Smart Thermostat Seasonal Energy Mode Selector
-- Combined Access Rights Checker (View, Edit, Delete)
-- University Ending Score & Honors Standing Converter
-- Water Supply Meter Tiered Commercial Bill
-- Exact Change Coin & Note Minimum Breakdown
+**Concepts Used**
+- Time Unit Conversion (Hours ↔ Minutes)
+- Modulo (`%`) & Integer Division (`/`)
+- 24-Hour Clock & Day Wrap-Around
+- User Input (`Scanner`)
 
 ---
 
-## Day 4 : 22 Dec 2026
+### 2. Parcel Delivery Priority Lane Score Assigner
+**File:** `Parcel_Delivery_Priority_Lane_Score_Assigner.java`
 
-- Train Arrival 24-Hour Time Addition With Day Wrap
-- Parcel Delivery Priority Lane Score Assigner
+Built a parcel priority scoring system that adds weighted points for fragile (+40), perishable (+50), express (+30), and long-distance (`>= 200`, +20) shipments, then assigns `Tier-1 Urgent`, `Tier-2 Fast`, or `Tier-3 Standard`.
 
----
-
-## Day 5 : 23 Dec 2026
-
-- Spiral Clockwise Matrix Traversal
-- 90-Degree Clockwise Matrix Rotation
-- Terrain Map Saddle-Point Lookout Spotter
-- Pascal's Triangle Rows Builder
-- Daily Profit Best Unbroken Streak Total
-- Grid Row-Zero Cleaner (Without Chain Reaction)
-- Stock Price Single Buy-Then-Sell Best Profit
-- Longest Consecutive Sequence Spotter
-- Hollow Diamond Star Pattern Generator
+**Concepts Used**
+- Boolean Attribute Evaluation
+- Weighted Score Accumulation
+- Threshold-Based Tier Classification
+- Conditional Statements (`if-else`)
