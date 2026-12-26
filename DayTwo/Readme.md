@@ -1,4 +1,4 @@
-# Day 2 - Java Programming Practice (Capgemini Training) [19-12-26]
+# Day 2 - Java Programming Practice (Capgemini Training)
 
 This folder contains my Day 2 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on strengthening decision-making logic, mathematical computations, business rule implementation, and coordinate geometry using Java.
 
