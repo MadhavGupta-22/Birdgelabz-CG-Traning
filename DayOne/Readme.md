@@ -1,4 +1,4 @@
-# Day 1 - Java Programming Practice (Capgemini Training) [18-12-26]
+# Day 1 - Java Programming Practice (Capgemini Training)
 
 This folder contains my Day 1 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on applying conditional logic, mathematical computations, date handling, and real-world business scenarios using Java.
 
