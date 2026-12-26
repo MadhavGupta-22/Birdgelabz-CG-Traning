@@ -1,4 +1,4 @@
-# Day 5 - Java Programming Practice (Capgemini Training) [26-12-26]
+# Day 5 - Java Programming Practice (Capgemini Training) [23-12-26]
 
 This folder contains my Day 5 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on mastering 2D arrays, matrix manipulations, traversal algorithms, pattern generation, and array optimization techniques through practical problem-solving scenarios.
 
