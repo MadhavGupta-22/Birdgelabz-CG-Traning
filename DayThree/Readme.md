@@ -1,18 +1,5 @@
 
-# Day 3 – Java Programming Practice
-
-This folder contains solutions to **Problems 9–13** from the BridgeLabz/Capgemini Java training series. The exercises focus on strengthening decision-making, bitwise operations, arithmetic calculations, progressive billing, and greedy algorithms through practical real-world scenarios.
-
-## Topics Covered
-
-### 9. Smart Thermostat Seasonal Energy Mode Selector
-- Applied conditional statements to determine the appropriate thermostat operating mode based on season and room temperature.
-- Implemented multiple temperature ranges for Summer and Winter while displaying the recommended target temperature.
-
-### 10. Combined Access Rights Checker (View, Edit, Delete)
-- Used bitwise operators to decode numeric permission flags.
-- Verified View, Edit, and Delete access independently using bitwise AND (`&`) operations.
-# Day 3 - Java Programming Practice (Capgemini Training) [21-12-26]
+# Day 3 - Java Programming Practice (Capgemini Training)
 
 This folder contains my Day 3 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on decision-making, bitwise operations, academic grading logic, progressive billing, and greedy algorithms through real-world scenarios.
 
@@ -82,15 +69,3 @@ Built a change calculator that computes the exact balance owed from a payment an
 - Integer Division (`/`) & Modulo (`%`)
 - Currency Denomination Breakdown
 - Conditional Control Flow
-### 11. University Ending Score & Honors Standing Converter
-- Calculated percentage and converted it to a 10-point academic score.
-- Determined the final academic standing based on subject-wise minimum requirements and distinction criteria.
-
-### 12. Water Supply Meter Tiered Commercial Bill
-- Implemented progressive slab-based billing for commercial water consumption.
-- Applied conservation rebates for low usage and high-consumption levies for excessive usage.
-
-### 13. Exact Change Coin & Note Minimum Breakdown
-- Calculated the exact change owed from a payment.
-- Used the greedy algorithm to determine the minimum number of Indian currency notes and coins required for the change.
-
