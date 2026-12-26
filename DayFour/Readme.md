@@ -1,4 +1,4 @@
-# Day 4 - Java Programming Practice (Capgemini Training) [22-12-26]
+# Day 4 - Java Programming Practice (Capgemini Training)
 
 This folder contains my Day 4 Java programming practice completed as part of the Capgemini Training Program. The exercises focus on time arithmetic with day rollover, conditional scoring, and priority-based classification using Java.
 
